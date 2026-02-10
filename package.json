@@ -1,0 +1,22 @@
+{
+  "name": "goit-node-cli",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KalyanovAnton/goit-node-cli.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KalyanovAnton/goit-node-cli/issues"
+  },
+  "homepage": "https://github.com/KalyanovAnton/goit-node-cli#readme",
+  "description": "",
+  "dependencies": {
+    "commander": "^14.0.3"
+  }
+}
